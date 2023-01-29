@@ -1,0 +1,3 @@
+This script connects to a ClickHouse server and repeatedly runs a query to retrieve index usage statistics from the system.indices table. The results are then printed on the screen, and the script sleeps for 2 seconds before running the query again. This allows you to monitor the index usage in real-time.
+
+You can customize this script to suit your specific needs, such as adding filtering or sorting conditions to the query, or writing the results to a file or database for further analysis.
